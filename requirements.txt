@@ -1,0 +1,3 @@
+streamlit
+# optional: pip install google-generative-ai if you want to use Gemini API
+# google-generative-ai
